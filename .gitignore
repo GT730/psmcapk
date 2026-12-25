@@ -1,0 +1,4 @@
+*.bak
+*.bak_*
+*.idsig
+.DS_Store
